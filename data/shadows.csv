@@ -1,0 +1,16 @@
+id,name,handle_twitter,handle_github,bio,location,domain,composite_score,twitter_score,github_score,status
+shadow_01,Anna Richter,@annabuilds,annabuilds,Ex-Stripe eng quietly building payment infra,Berlin DE,FinTech,87,82,91,hot
+shadow_02,Mikael Lindström,@mikaelml,mikaelml,Ex-Spotify ML lead exploring generative audio,Stockholm SE,AI / Music,72,65,80,active
+shadow_03,Clara Dubois,@claraops,claradevops,Ex-Datadog SRE prototyping observability tooling,Paris FR,DevTools,91,85,95,hot
+shadow_04,Tomás Ferreira,@tomasbuilds,tomasf,Ex-Revolut PM exploring embedded finance,Lisbon PT,FinTech,50,52,48,emerging
+shadow_05,Sasha Volkov,@saborai,sashavolkov,Ex-DeepMind researcher working on agent frameworks,London UK,AI,94,90,96,hot
+shadow_06,Elena Kowalski,@elocommerce,ekowalski,Ex-Zalando CTO prototyping social commerce,Berlin DE,Commerce,59,62,55,active
+shadow_07,Lars Petersen,@lars3d,larsp3d,Ex-Unity eng building spatial computing SDK,Copenhagen DK,Gaming / 3D,45,38,52,emerging
+shadow_08,Maria Santos,@mariafin,mariasantos,Ex-Wise ops lead designing cross-border payroll,Lisbon PT,FinTech,68,70,65,active
+shadow_09,Jakob Brenner,@jakobdata,jbrenner,Ex-Celonis data eng building process-mining API,Munich DE,Enterprise,83,78,88,hot
+shadow_10,Iris Van der Berg,@irisvdb,irisvdb,Ex-ASML researcher exploring quantum sensing,Eindhoven NL,DeepTech,52,45,58,emerging
+shadow_11,Nikos Papadopoulos,@nikoslog,nikosp,Ex-Delivery Hero eng building logistics OS,Athens GR,Logistics,61,55,68,active
+shadow_12,Sofia Lindqvist,@sofiauxfi,sofialindqvist,Ex-Klarna designer creating FinTech design system,Stockholm SE,FinTech / UX,79,85,72,hot
+shadow_13,Marco Rossi,@marcoiot,marcorossi,Ex-Ferrari IoT eng prototyping EV fleet platform,Turin IT,Automotive,47,40,55,emerging
+shadow_14,Amara Okafor,@amarapay,amaraokafor,Ex-Adyen infra eng building payment orchestration,Amsterdam NL,Payments,73,68,78,active
+shadow_15,Felix Wagner,@felixaiops,felixwagner,Ex-SAP architect designing enterprise AI agents,Berlin DE,Enterprise AI,85,80,90,hot

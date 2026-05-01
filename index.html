@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Penumbra — Discover stealth founders through triangulated oracle signals across Twitter and GitHub.">
+  <title>Penumbra | Shadow Signal Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="particle-canvas"></canvas>
+  <div id="app">
+    <header id="main-header">
+      <div class="header-left">
+        <div class="logo">
+          <span class="logo-icon">◉</span>
+          <h1>PENUMBRA</h1>
+        </div>
+        <p class="tagline">Shadow Signal Intelligence</p>
+      </div>
+      <div class="header-right">
+        <div class="signal-indicator">
+          <span class="pulse-dot"></span>
+          <span class="signal-text">Triangulating signals…</span>
+        </div>
+        <div class="stats-bar">
+          <div class="stat"><span class="stat-value" id="stat-oracles">0</span><span class="stat-label">Oracles</span></div>
+          <div class="stat"><span class="stat-value" id="stat-shadows">0</span><span class="stat-label">Shadows</span></div>
+          <div class="stat"><span class="stat-value" id="stat-signals">0</span><span class="stat-label">Signals</span></div>
+        </div>
+      </div>
+    </header>
+    <main id="main-content">
+      <aside id="oracle-panel">
+        <div class="panel-header">
+          <div class="panel-title">⟐ Oracles</div>
+          <div class="panel-actions">
+            <button class="btn-sm" id="btn-select-all" onclick="selectAllOracles()">All</button>
+            <button class="btn-sm" id="btn-clear-all" onclick="clearAllOracles()">Clear</button>
+          </div>
+        </div>
+        <div class="oracle-list" id="oracle-list"></div>
+      </aside>
+      <section id="graph-container">
+        <svg id="graph-svg"></svg>
+        <div class="graph-legend" id="graph-legend">
+          <div class="legend-item"><div class="legend-dot" style="background:var(--accent-purple);box-shadow:0 0 6px var(--accent-purple)"></div><span class="legend-label">Oracle</span></div>
+          <div class="legend-item"><div class="legend-dot" style="background:var(--accent-cyan)"></div><span class="legend-label">Shadow</span></div>
+          <div class="legend-item"><div class="legend-line" style="background:var(--channel-twitter)"></div><span class="legend-label">Twitter</span></div>
+          <div class="legend-item"><div class="legend-line" style="background:var(--channel-github)"></div><span class="legend-label">GitHub</span></div>
+        </div>
+        <div class="graph-controls">
+          <button class="graph-btn" id="btn-zoom-in" onclick="graphZoomIn()" title="Zoom In">+</button>
+          <button class="graph-btn" id="btn-zoom-out" onclick="graphZoomOut()" title="Zoom Out">−</button>
+          <button class="graph-btn" id="btn-zoom-fit" onclick="graphZoomFit()" title="Fit View">⊡</button>
+        </div>
+        <div class="graph-tooltip" id="graph-tooltip">
+          <div class="tooltip-name" id="tooltip-name"></div>
+          <div class="tooltip-sub" id="tooltip-sub"></div>
+          <div class="tooltip-score" id="tooltip-score"></div>
+        </div>
+      </section>
+      <aside id="shadow-panel"></aside>
+    </main>
+  </div>
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

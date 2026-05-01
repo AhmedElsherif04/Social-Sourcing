@@ -1,0 +1,11 @@
+id,name,handle_twitter,handle_github,fund,focus,avatar_url,tier
+oracle_01,Christoph Janz,@chrija,chrija,Point Nine Capital,"SaaS, B2B, DevTools",,tier1
+oracle_02,Reshma Sohoni,@reshmasohoni,reshmasohoni,Seedcamp,"DeepTech, Enterprise",,tier1
+oracle_03,Taavet Hinrikus,@tfrikkus,taavet,Wise Angel Fund,"FinTech, Infra",,tier1
+oracle_04,Sophia Bendz,@sophiabendz,sophiabendz,Cherry Ventures,"Consumer, Climate",,tier2
+oracle_05,Christian Miele,@christianmiele,cmiele,Headline,"B2B, Marketplace",,tier2
+oracle_06,Fabrice Grinda,@fabricegrinda,fgrinda,FJ Labs,"Marketplace, FinTech",,tier1
+oracle_07,Check Warner,@checkwarner,checkwarner,Ada Ventures,"Impact, DeepTech",,tier2
+oracle_08,Janneke Niessen,@jannekeniessen,jniessen,CapitalT,"SaaS, HR-Tech",,tier3
+oracle_09,Roberto Bonanzinga,@rbonanzinga,rbonanzinga,InReach Ventures,"AI, SaaS",,tier2
+oracle_10,Raluca Ragab,@ralucaragab,rragab,Backed VC,"DevTools, Infra",,tier3

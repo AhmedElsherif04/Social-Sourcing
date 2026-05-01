@@ -1,0 +1,41 @@
+id,oracle_id,shadow_id,channel,signal_type,strength,following_since,timestamp,evidence
+sig_001,oracle_01,shadow_01,twitter,follow,0.70,2026-03-12,2026-04-28T14:30:00Z,Followed @annabuilds after her thread on payment infra
+sig_002,oracle_01,shadow_09,twitter,like,0.80,,2026-04-27T09:15:00Z,Liked thread about process-mining API benchmarks
+sig_003,oracle_01,shadow_15,github,star,0.90,,2026-04-25T18:00:00Z,Starred enterprise-ai-agents repo
+sig_004,oracle_01,shadow_04,twitter,like,0.40,,2026-04-26T11:00:00Z,Liked embedded finance post
+sig_005,oracle_02,shadow_05,twitter,follow,0.90,2026-02-20,2026-04-29T08:45:00Z,Followed @saborai after agent frameworks paper
+sig_006,oracle_02,shadow_10,twitter,repost,0.70,,2026-04-27T16:20:00Z,Reposted quantum sensing research thread
+sig_007,oracle_02,shadow_03,github,star,0.60,,2026-04-24T20:00:00Z,Starred observability-toolkit repo
+sig_008,oracle_03,shadow_01,twitter,follow,0.85,2026-01-15,2026-04-28T10:30:00Z,Followed @annabuilds — both ex-fintech
+sig_009,oracle_03,shadow_08,twitter,like,0.75,,2026-04-26T14:00:00Z,Liked cross-border payroll vision post
+sig_010,oracle_03,shadow_12,twitter,like,0.60,,2026-04-25T09:00:00Z,Liked FinTech design system mockup thread
+sig_011,oracle_03,shadow_04,twitter,follow,0.70,2026-04-01,2026-04-29T12:00:00Z,Followed @tomasbuilds after Revolut alumni thread
+sig_012,oracle_04,shadow_12,twitter,follow,0.80,2026-03-05,2026-04-28T17:30:00Z,Followed @sofiauxfi after design system showcase
+sig_013,oracle_04,shadow_06,twitter,like,0.65,,2026-04-27T11:00:00Z,Liked social commerce trend analysis
+sig_014,oracle_04,shadow_13,twitter,like,0.50,,2026-04-23T15:00:00Z,Liked EV fleet platform concept post
+sig_015,oracle_05,shadow_06,twitter,follow,0.70,2026-03-22,2026-04-29T10:15:00Z,Followed @elocommerce after marketplace thesis post
+sig_016,oracle_05,shadow_11,github,star,0.55,,2026-04-26T19:00:00Z,Starred logistics-os prototype repo
+sig_017,oracle_05,shadow_09,twitter,repost,0.85,,2026-04-28T08:30:00Z,Reposted process-mining benchmark results
+sig_018,oracle_06,shadow_14,twitter,follow,0.80,2026-02-10,2026-04-29T14:00:00Z,Followed @amarapay after payment orchestration thread
+sig_019,oracle_06,shadow_01,twitter,like,0.60,,2026-04-27T13:00:00Z,Liked Stripe infra deep-dive thread
+sig_020,oracle_06,shadow_11,twitter,follow,0.70,2026-04-10,2026-04-28T16:45:00Z,Followed @nikoslog — logistics marketplace angle
+sig_021,oracle_07,shadow_10,twitter,follow,0.75,2026-03-18,2026-04-29T09:30:00Z,Followed @irisvdb after quantum sensing demo
+sig_022,oracle_07,shadow_05,github,star,0.80,,2026-04-26T22:00:00Z,Starred agent-framework-core repo
+sig_023,oracle_07,shadow_13,twitter,like,0.45,,2026-04-24T10:00:00Z,Liked EV sustainability post
+sig_024,oracle_08,shadow_03,twitter,follow,0.70,2026-02-28,2026-04-28T11:00:00Z,Followed @claraops after SRE tooling thread
+sig_025,oracle_08,shadow_15,twitter,like,0.60,,2026-04-27T15:30:00Z,Liked enterprise AI agent demo video
+sig_026,oracle_08,shadow_02,github,star,0.50,,2026-04-25T21:00:00Z,Starred generative-audio-ml repo
+sig_027,oracle_09,shadow_05,twitter,follow,0.90,2026-01-08,2026-04-30T08:00:00Z,Followed @saborai — strong AI conviction
+sig_028,oracle_09,shadow_02,twitter,follow,0.75,2026-03-15,2026-04-29T11:30:00Z,Followed @mikaelml after generative audio demo
+sig_029,oracle_09,shadow_15,github,star,0.85,,2026-04-28T19:00:00Z,Starred enterprise-ai-agents repo
+sig_030,oracle_09,shadow_03,twitter,like,0.60,,2026-04-27T10:00:00Z,Liked observability platform comparison thread
+sig_031,oracle_10,shadow_03,twitter,follow,0.85,2026-02-05,2026-04-29T16:00:00Z,Followed @claraops — DevTools thesis match
+sig_032,oracle_10,shadow_14,github,star,0.70,,2026-04-28T12:00:00Z,Starred payment-orchestration-sdk repo
+sig_033,oracle_10,shadow_07,twitter,like,0.40,,2026-04-24T14:00:00Z,Liked spatial computing SDK announcement
+sig_034,oracle_01,shadow_03,twitter,like,0.65,,2026-04-29T15:00:00Z,Liked DevOps pipeline optimization thread
+sig_035,oracle_06,shadow_08,twitter,like,0.55,,2026-04-26T08:30:00Z,Liked cross-border payment challenges post
+sig_036,oracle_09,shadow_09,twitter,follow,0.78,2026-03-28,2026-04-30T10:00:00Z,Followed @jakobdata after enterprise data talk
+sig_037,oracle_04,shadow_02,twitter,like,0.45,,2026-04-25T13:00:00Z,Liked generative audio art post
+sig_038,oracle_05,shadow_15,twitter,like,0.50,,2026-04-27T17:00:00Z,Liked SAP transformation article
+sig_039,oracle_02,shadow_09,twitter,like,0.65,,2026-04-28T07:00:00Z,Liked process mining for deep tech post
+sig_040,oracle_07,shadow_14,twitter,follow,0.60,2026-04-15,2026-04-30T11:30:00Z,Followed @amarapay — impact payments thesis
